@@ -1,6 +1,6 @@
 Backend Dependencies
 express - backend web framework
-cors - access resources from a different origin
+cors - access resources from a different origin (frontend and backend are on different domains)
 dotenv - load enviroment variables from .env
 stream-chat - official JS client to work with Stream Chat
 openai - open AI client
